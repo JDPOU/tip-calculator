@@ -36,5 +36,5 @@ tvResult.text = "Tip: $%.2f".format(tipAmount)
 ## 👤 Author
 * **Vance Reed**
 * **Role:** Student, University of Oklahoma
-* **Course:** SDI 3143]
+* **Course:** SDI 3143
 * **Assignment:** Front-end XML & Kotlin Back-end Demo
