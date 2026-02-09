@@ -3,7 +3,7 @@
 A native Android application that calculates a tip based on a user-entered bill amount. This project demonstrates the connection between an **XML Front-end** and a **Kotlin Back-end**.
 
 ## Screenshot
-<img src="Screenshot_20260209_TipCalculator.png" width="300" />
+<img src="Screenshot_20260209_TipCalculator.png" width="300" alt="Screenshot of Tip Calculator App" />
 
 ## 🎥 Features
 * **User Input:** Accepts decimal input for bill amounts.
