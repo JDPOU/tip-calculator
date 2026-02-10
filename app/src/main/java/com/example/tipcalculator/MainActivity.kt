@@ -30,10 +30,11 @@ class MainActivity : AppCompatActivity() {
 
                 // Calculate 15%
                 val tipAmount = billAmount * 0.15
+                val totalAmount = billAmount + tipAmount
 
                 // Update the result text
                 // "%.2f" formats it to show exactly 2 decimal places (e.g., $4.50)
-                tvResult.text = "Tip: $%.2f".format(tipAmount)
+                tvResult.text = "Tip: $%.2f\nTotal: $%.2f".format(tipAmount, totalAmount)
             } else {
                 tvResult.text = "Please enter amount"
             }
