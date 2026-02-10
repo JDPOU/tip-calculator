@@ -22,6 +22,13 @@ A native Android application that calculates a tip based on a user-entered bill 
 3.  Connect an Android device or start an Emulator (e.g., Pixel 10 Pro).
 4.  Click the green **Run** (Play) button.
 
+## 📲 Download & Install
+To try the app on your own Android device without building the code:
+1.  Visit the **[Official Releases Page](https://github.com/virtualvance/TipCalculator/releases)**.
+2.  Download the `TipCalculator.apk` file.
+3.  Open the file on your Android device and click **Install**.
+    * *Note: You may need to "Allow installation from unknown sources" in your security settings.*
+
 ## 💻 Code Highlight
 The core logic connects the UI to the code using `findViewById` and handles the calculation safely:
 
@@ -36,5 +43,5 @@ tvResult.text = "Tip: $%.2f".format(tipAmount)
 ## 👤 Author
 * **Vance Reed**
 * **Role:** Student, University of Oklahoma
-* **Course:** SDI 3143
+* **Course:** SDI 3143 (Software Dev & Integration - Mobile App Dev)
 * **Assignment:** Front-end XML & Kotlin Back-end Demo
